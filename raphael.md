@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://github.com/Project-Elixir/docs/blob/bkl/res/elixir-a16banner.png" />
+  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/release_banner_v7_warm_16x9.png" />
 </p>
 
-### Introducing Project Elixir now based on Android 16 シ
+### Introducing Project Elixir now based on Android 17 (Cinnamon Bun) シ
 > <p>"Redefine Simplicity with your android experience on our minimalistic custom rom — where sleek design meets robust security, performance, and stability."</p>
 
 ### ⊀ Unleash Innovation ⊁
@@ -21,15 +21,15 @@
 > * We are not responsible for anything that may happen to your phone by installing any kernels.
 > * You do it at your own risk and take the responsibility upon yourself
 > * You are not to blame Project Elixir or its respected developers for any of your loss.
-> * Be careful while going through download, installation guide, changelog links as A12 = v2.0 (snow), A13 = v3.0 (Tiramisu) and A14 = v4.0 (UNO), A15 = 5.0 (vany) and A16 = v6.0 (bkl) respective branch.
+> * Be careful while going through download, installation guide, changelog links as A12 = v2.0 (snow), A13 = v3.0 (Tiramisu) and A14 = v4.0 (UNO), A15 = v5.0 (vany), A16 = v6.0 (bkl), and A17 = v7.0 (cb) respective branch.
 
 > [!Tip]
 > **Basic Notes for all users:**  
-> * The provided instructions are for Project Elixir based on Android 16.
+> * The provided instructions are for Project Elixir based on Android 17 (Cinnamon Bun).
 > * These will only work if you follow every section and step precisely
 > * Do not continue after something fails! Contact in support group for help
 > * The device must have an unlocked bootloader & has Platform Tools installed in pc.
-> * If you are moving from any other Android version to Android 16, it is necessary to do CLEAN FLASH (Format Data)
+> * If you are moving from any other Android version to Android 17 (Cinnamon Bun), it is necessary to do CLEAN FLASH (Format Data)
 > * Take a backup for safe side (If you are coming from older Android version or doing a clean flash)
 > * For any queries or help related to Elixir, join our support group : [Tap Here](https://telegram.me/Elixir_Discussion)  
 
@@ -38,7 +38,7 @@
    - **Platform Tools Link (Windows)**: [platform-tools-latest-windows.zip](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
 
 2. Download the Recovery from the link below:
-   - **Recovery Link [ For Android 14 ]:** [OFOX Recovery](https://sourceforge.net/projects/project-elixir/files/fifteen/raphael/recovery/)
+   - **Recovery Link [ For Android 14 ]:** [OFOX Recovery](https://sourceforge.net/projects/project-elixir/files/seventeen/raphael/recovery/)
 
 3. Download the Project Elixir ROM for Redmi K20 Pro/Mi 9T Pro aka Raphael/Raphaelin from a reliable source.
    - **Project Elixir ROM Link**: [DOWNLOAD](https://projectelixiros.com/device/raphael)
@@ -169,7 +169,7 @@ Decryption to Decryption `(Android 13 to Android 13)`
 
 > [!Important]
 > **May Required Files:**
-> * Retrofit Supported Recovery : [Tap Here for link](https://sourceforge.net/projects/project-elixir/files/fifteen/raphael/recovery/)
+> * Retrofit Supported Recovery : [Tap Here for link](https://sourceforge.net/projects/project-elixir/files/seventeen/raphael/recovery/)
 > * Android 13 Legacy Recovery (For encrypted user's): [Tap here for link](https://t.me/Al_Arabis_Cloud/104)
 > * Android 13 Legacy Recovery (For decrypted user's): [Tap here for link](https://t.me/Al_Arabis_Cloud/107)
 > * Legacy2Retrofit.zip : [Tap Here for link](https://t.me/Al_Arabis_Cloud/108)
@@ -195,5 +195,5 @@ Decryption to Decryption `(Android 13 to Android 13)`
 > **Donate**: [Do consider donating or buying us a coffee](https://projectelixiros.com/donate)
 
 <p align="center">
-  <img src="https://github.com/Project-Elixir/docs/blob/bkl/res/elixir-copyright.png" />
+  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/buymeacoffee_cover_4x1_bmc_light.png" />
 </p>

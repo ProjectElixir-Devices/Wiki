@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://github.com/Project-Elixir/docs/blob/bkl/res/elixir-a16banner.png" />
+  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/release_banner_v7_warm_16x9.png" />
 </p>
 
-### Introducing Project Elixir now based on Android 16 シ
+### Introducing Project Elixir now based on Android 17 (Cinnamon Bun) シ
 > <p>"Redefine Simplicity with your android experience on our minimalistic custom rom — where sleek design meets robust security, performance, and stability."</p>
 
 ### ⊀ Unleash Innovation ⊁
@@ -21,15 +21,15 @@
 > * We are not responsible for anything that may happen to your phone by installing any kernels.
 > * You do it at your own risk and take the responsibility upon yourself
 > * You are not to blame Project Elixir or its respected developers for any of your loss.
-> * Be careful while going through download, installation guide, changelog links as A12 = v2.0 (snow), A13 = v3.0 (Tiramisu) and A14 = v4.0 (UNO), A15 = 5.0 (vany) and A16 = v6.0 (bkl) respective branch.
+> * Be careful while going through download, installation guide, changelog links as A12 = v2.0 (snow), A13 = v3.0 (Tiramisu) and A14 = v4.0 (UNO), A15 = v5.0 (vany), A16 = v6.0 (bkl), and A17 = v7.0 (cb) respective branch.
 
 > [!Tip]
 > **Basic Notes for all users:**  
-> * The provided instructions are for Project Elixir based on Android 16.
+> * The provided instructions are for Project Elixir based on Android 17 (Cinnamon Bun).
 > * These will only work if you follow every section and step precisely
 > * Do not continue after something fails! Contact in support group for help
 > * The device must have an unlocked bootloader & has Platform Tools installed in pc.
-> * If you are moving from any other Android version to Android 16, it is necessary to do CLEAN FLASH (Format Data)
+> * If you are moving from any other Android version to Android 17 (Cinnamon Bun), it is necessary to do CLEAN FLASH (Format Data)
 > * Take a backup for safe side (If you are coming from older Android version or doing a clean flash)
 > * For any queries or help related to Elixir, join our support group : [Tap Here](https://telegram.me/Elixir_Discussion)  
 
@@ -41,7 +41,7 @@
    - **Project Elixir ROM Link**: [DOWNLOAD](https://projectelixiros.com/device/lynx)
 
 3. Download the Recovery/Boot/other required files:
-   - **Reqired files Link [ For Android 16 ]:** [Tap Here](https://projectelixiros.com/device/lynx)
+   - **Reqired files Link [ For Android 17 (Cinnamon Bun) ]:** [Tap Here](https://projectelixiros.com/device/lynx)
 
 > [!Warning]
 > * I am assuing that you have already unlocked the bootloader and ready to go. If not then please unlock your bootloader first using fastboot mode.
@@ -156,7 +156,7 @@ adb -d sideload filename.zip
 > * Gapps is already included in zip no need to flash additionally
 > * First boot usually takes no longer than 15 minutes, depending on the device. If it takes longer, you may have missed a step.
 > * If you are coming from PORTs then you need to Format Data and flash latest firmware [depending on the device]
-> * If you are coming from Android 12/13/14/15 to Android 16 then clean flash is compulsory and format data.
+> * If you are coming from Android 12/13/14/15/16 to Android 17 (Cinnamon Bun) then clean flash is compulsory and format data.
 > * If you are encrypted do format Data before flashing build to avoid bugs.
 
 <br>
@@ -165,5 +165,5 @@ adb -d sideload filename.zip
 > **Donate**: [Do consider donating or buying us a coffee](https://projectelixiros.com/donate)
 
 <p align="center">
-  <img src="https://github.com/Project-Elixir/docs/blob/bkl/res/elixir-copyright.png" />
+  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/buymeacoffee_cover_4x1_bmc_light.png" />
 </p>
