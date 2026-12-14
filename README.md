@@ -1,24 +1,16 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/release_banner_v7_warm_16x9.png" alt="Project Elixir v7.0 Android 17 Cinnamon Bun" />
+  <img src="assets/readme/banner.svg" alt="Installation Wiki" width="100%" />
 </p>
 
-<br>
+## Installation Wiki — Project Elixir Android 17 シ
 
-### Project Elixir Official Installation Wiki — Android 17 (Cinnamon Bun · `cb`) シ
+Official installation documentation for **Project Elixir v7.0 (Android 17 · Cinnamon Bun · `cb`)** — providing tested bootloader, recovery, clean-flash, and post-install instructions for every active device.
 
-> *"Redefine Simplicity with your Android experience on our minimalistic custom ROM — where Material 3 Expressive design meets robust security, performance, and stability."*
+### Highlights
 
-[![Download Project Elixir](https://img.shields.io/sourceforge/dm/project-elixir.svg)](https://projectelixiros.com/download) <img src="https://komarev.com/ghpvc/?username=Project-Elixir&style=flat-square" alt="Project-Elixir" /> [![Download Project Elixir](https://img.shields.io/sourceforge/dt/project-elixir.svg)](https://projectelixiros.com/download)
-
-> [!WARNING]
-> **Branch Map:** `A12 = v2.0 (snow)` · `A13 = v3.0 (Tiramisu)` · `A14 = v4.0 (UNO)` · `A15 = v5.0 (vany)` · `A16 = v6.0 (bkl)` · **`A17 = v7.0 (cb)`**
-
-> [!TIP]
-> **Essential Flashing Rules for Android 17 (`cb`):**
-> - Unlocked bootloader + latest Platform Tools required.
-> - Moving from Android 12/13/14/15/16 to **Android 17 (Cinnamon Bun)** requires **Clean Flash (Format Data)**.
-> - **GApps are pre-included** — do not flash additional GApps zips.
-> - Always back up your personal data before flashing.
+- **Complete Device Coverage** — Dedicated `<codename>.md` flashing guides for all 68 active official Xiaomi, Pixel, OnePlus, Samsung, Nothing, Motorola & GSI targets
+- **Clear Android 17 Branch Map** — `A12 (snow)` · `A13 (Tiramisu)` · `A14 (UNO)` · `A15 (vany)` · `A16 (bkl)` · **`A17 (cb)`**
+- **Safe First-Boot Checklist** — Covers GApps pre-inclusion, Clean Flash / Format Data rules, Play Integrity setup & Automated Depth Clock defaults
 
 ### Active Device Installation Guides (68 Devices)
 
@@ -109,19 +101,35 @@
 
 </details>
 
+### Project Links
+
+<p>
+  <a href="https://projectelixiros.com"><img src="assets/readme/btn_website.svg" alt="Official Website" height="40" /></a>&nbsp;
+  <a href="https://projectelixiros.com/team"><img src="assets/readme/btn_team.svg" alt="Meet the Team" height="40" /></a>&nbsp;
+  <a href="https://projectelixiros.com/download"><img src="assets/readme/btn_download.svg" alt="Download Builds" height="40" /></a><br/>
+  <a href="https://projectelixiros.com/changelog"><img src="assets/readme/btn_changelog.svg" alt="Changelog" height="40" /></a>&nbsp;
+  <a href="https://t.me/Elixir_Updates"><img src="assets/readme/btn_updates.svg" alt="Telegram Updates" height="40" /></a>&nbsp;
+  <a href="https://t.me/Elixir_Discussion"><img src="assets/readme/btn_support.svg" alt="Support Group" height="40" /></a>
+</p>
+
+### Support Project Elixir
+
+Project Elixir is independently maintained and community-driven. Support ongoing development and server infrastructure:
+
+<p>
+  <a href="https://www.patreon.com/ProjectElixir"><img src="assets/readme/btn_patreon.svg" alt="Patreon Early Access" height="40" /></a>&nbsp;
+  <a href="https://projectelixiros.com/donate"><img src="assets/readme/btn_bmc.svg" alt="Buy Me a Coffee" height="40" /></a>&nbsp;
+  <a href="https://projectelixiros.com/donate"><img src="assets/readme/btn_paypal.svg" alt="PayPal" height="40" /></a>
+</p>
+
+UPI ID *(click the copy button on the right to copy directly to clipboard)*
+
+```text
+dwarmachine24@oksbi
+```
+
 ---
 
-### Essential Project Elixir Links
-
-- **Official Website:** [projectelixiros.com](https://projectelixiros.com)
-- **Official Downloads:** [projectelixiros.com/download](https://projectelixiros.com/download)
-- **Full Changelogs:** [projectelixiros.com/changelog](https://projectelixiros.com/changelog)
-- **Maintainers Code & Documentation:** [projectelixiros.com/documentation](https://projectelixiros.com/documentation)
-- **Apply for Maintainership:** [Maintainer Application Form](https://docs.google.com/forms/d/1eme8i0nXFNpv2fEfbskoANIwLUGy4KcYXssluWv6obE)
-- **Telegram Updates Channel:** [@Elixir_Updates](https://t.me/Elixir_Updates)
-- **Telegram Community Group:** [@Elixir_Discussion](https://t.me/Elixir_Discussion)
-- **Support / Buy Me a Coffee:** [projectelixiros.com/donate](https://projectelixiros.com/donate)
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/buymeacoffee_cover_4x1_bmc_light.png" alt="Project Elixir Android 17" />
+  <img src="assets/readme/footer.svg" alt="Project Elixir Android 17 Cinnamon Bun" width="100%" />
 </p>

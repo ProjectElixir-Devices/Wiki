@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="126" viewBox="0 0 960 126" role="img" aria-label="Project Elixir Android 17">
+  <defs>
+    <clipPath id="fClip">
+      <rect x="2" y="2" width="956" height="122" rx="28" />
+    </clipPath>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBE7D8"/>
+      <stop offset="55%" stop-color="#FCEEE2"/>
+      <stop offset="100%" stop-color="#FBE3D2"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect x="2" y="2" width="956" height="122" rx="28" fill="url(#fGrad)" />
+    <ellipse cx="468" cy="118" rx="68" ry="28" fill="#D7F0DF" opacity="0.72" />
+    <ellipse cx="628" cy="4" rx="46" ry="22" fill="#DCE6FF" opacity="0.7" />
+    <ellipse cx="904" cy="108" rx="56" ry="44" fill="#FADDB8" opacity="0.75" />
+    <path d="M902 44 C902 58 908 64 922 64 C908 64 902 70 902 84 C902 70 896 64 882 64 C896 64 902 58 902 44 Z" fill="#C7ECD4" />
+
+    <g transform="translate(66, 63)">
+      <g fill="#F8CFC1">
+        <circle cx="0" cy="-24" r="10"/><circle cx="17" cy="-17" r="10"/><circle cx="24" cy="0" r="10"/>
+        <circle cx="17" cy="17" r="10"/><circle cx="0" cy="24" r="10"/><circle cx="-17" cy="17" r="10"/>
+        <circle cx="-24" cy="0" r="10"/><circle cx="-17" cy="-17" r="10"/><circle cx="0" cy="0" r="22"/>
+      </g>
+      <circle cx="0" cy="0" r="10.5" fill="none" stroke="#532316" stroke-width="2.2" />
+      <text x="0" y="4.5" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#532316">c</text>
+    </g>
+
+    <text x="116" y="57" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1A1716">Project Elixir · Android 17</text>
+    <text x="116" y="83" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#5D4F49">Copyright © 2021–2027 Project Elixir · Crafted for Pure Simplicity</text>
+
+    <rect x="596" y="45" width="122" height="34" rx="17" fill="#FBE5B6" />
+    <text x="657" y="66.5" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#5B3F12">Cinnamon Bun</text>
+
+    <rect x="730" y="45" width="144" height="34" rx="17" fill="#FAD2C2" />
+    <text x="802" y="66.5" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#5E2718">projectelixiros.com</text>
+  </g>
+  <rect x="2" y="2" width="956" height="122" rx="28" fill="none" stroke="#E9CFC1" stroke-width="1.5" />
+</svg>

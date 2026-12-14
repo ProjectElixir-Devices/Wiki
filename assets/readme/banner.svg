@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-label="Installation Wiki">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="956" height="248" rx="30" />
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCF7F1"/>
+      <stop offset="100%" stop-color="#F7EFE7"/>
+    </linearGradient>
+    <linearGradient id="burstOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE8D0"/>
+      <stop offset="100%" stop-color="#F8D8B8"/>
+    </linearGradient>
+    <linearGradient id="burstInner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAD9B4"/>
+      <stop offset="100%" stop-color="#F4C796"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="956" height="248" rx="30" fill="url(#bgGrad)" />
+    <ellipse cx="878" cy="232" rx="92" ry="64" fill="#DDF3E6" opacity="0.88" />
+    <rect x="620" y="160" width="96" height="44" rx="22" fill="#E6ECFB" opacity="0.85" />
+    <rect x="880" y="42" width="32" height="32" rx="10" fill="#CFE2FF" opacity="0.95" />
+    <path d="M684 44 C684 62 692 70 710 70 C692 70 684 78 684 96 C684 78 676 70 658 70 C676 70 684 62 684 44 Z" fill="#C9EED8" />
+
+    <g transform="translate(794, 126)">
+      <g fill="url(#burstOuter)">
+        <circle cx="0" cy="-62" r="24"/><circle cx="31" cy="-54" r="24"/><circle cx="54" cy="-31" r="24"/>
+        <circle cx="62" cy="0" r="24"/><circle cx="54" cy="31" r="24"/><circle cx="31" cy="54" r="24"/>
+        <circle cx="0" cy="62" r="24"/><circle cx="-31" cy="54" r="24"/><circle cx="-54" cy="31" r="24"/>
+        <circle cx="-62" cy="0" r="24"/><circle cx="-54" cy="-31" r="24"/><circle cx="-31" cy="-54" r="24"/>
+        <circle cx="0" cy="0" r="58"/>
+      </g>
+      <g fill="url(#burstInner)">
+        <circle cx="0" cy="-42" r="18"/><circle cx="29.7" cy="-29.7" r="18"/><circle cx="42" cy="0" r="18"/>
+        <circle cx="29.7" cy="29.7" r="18"/><circle cx="0" cy="42" r="18"/><circle cx="-29.7" cy="29.7" r="18"/>
+        <circle cx="-42" cy="0" r="18"/><circle cx="-29.7" cy="-29.7" r="18"/><circle cx="0" cy="0" r="40"/>
+      </g>
+      <g transform="translate(-26, -26) scale(2.16)">
+        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22.5V5.5z" fill="none" stroke="#4A2B11" stroke-width="2.2" stroke-linejoin="round"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20M9 8h6M9 12h4" fill="none" stroke="#4A2B11" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="956" height="248" rx="30" fill="none" stroke="#E7DDD3" stroke-width="1.5" />
+
+  <rect x="44" y="34" width="184" height="24" rx="12" fill="#F5DFC4" />
+  <text x="136.0" y="50" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#6D431E">FLASHING GUIDES · WIKI</text>
+
+  <text x="44" y="116" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8" fill="#181615">Installation Wiki</text>
+  <text x="44" y="152" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#57504C">Step-by-step Android 17 flashing guides &amp; recovery instructions per device.</text>
+
+  <rect x="44" y="182" width="112" height="32" rx="16" fill="#F8DEC0" />
+  <text x="100.0" y="202.5" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#5D3816">68 Guides</text>
+
+  <rect x="168" y="182" width="118" height="32" rx="16" fill="#D5E4FF" />
+  <text x="227.0" y="202.5" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1E3E72">Clean Flash</text>
+
+  <rect x="298" y="182" width="104" height="32" rx="16" fill="#CEEFDA" />
+  <text x="350.0" y="202.5" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#184C2C">Branch cb</text>
+</svg>

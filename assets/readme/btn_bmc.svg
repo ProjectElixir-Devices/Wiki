@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="42" viewBox="0 0 192 42" role="img" aria-label="Buy Me a Coffee">
+  <rect x="1" y="1" width="190" height="40" rx="20" fill="#FCF1DE" stroke="#F2DDBB" stroke-width="1.3" />
+  <g transform="translate(15, 11) scale(0.83)">
+    <path d="M5.5 8h10v6a4.5 4.5 0 0 1-4.5 4.5H10A4.5 4.5 0 0 1 5.5 14V8z" fill="#5B3B10"/><path d="M15.5 9.5h2a2 2 0 0 1 0 4h-2" fill="none" stroke="#5B3B10" stroke-width="2"/>
+  </g>
+  <text x="109.0" y="25.5" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#5B3B10">Buy Me a Coffee</text>
+</svg>
