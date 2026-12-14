@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="184" height="42" viewBox="0 0 184 42" role="img" aria-label="Telegram Updates">
-  <rect x="1" y="1" width="182" height="40" rx="20" fill="#E3EEFF" stroke="#C8DDFC" stroke-width="1.3" />
-  <g transform="translate(15, 11) scale(0.83)">
-    <path d="M20 4.5L3.8 11l6.4 2.4L12.6 20 20 4.5z" fill="#163B70"/>
-  </g>
-  <text x="105.0" y="25.5" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#163B70">Telegram Updates</text>
-</svg>

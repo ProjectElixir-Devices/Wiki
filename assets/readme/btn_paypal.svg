@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="136" height="42" viewBox="0 0 136 42" role="img" aria-label="PayPal">
-  <rect x="1" y="1" width="134" height="40" rx="20" fill="#E4F0FF" stroke="#C7DDFB" stroke-width="1.3" />
-  <g transform="translate(15, 11) scale(0.83)">
-    <rect x="3.5" y="5.5" width="17" height="13" rx="2.6" fill="none" stroke="#163B70" stroke-width="2"/><path d="M3.5 10h17M7.5 14.5h4" stroke="#163B70" stroke-width="2" stroke-linecap="round"/>
-  </g>
-  <text x="81.0" y="25.5" text-anchor="middle" font-family="'Google Sans', 'Product Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#163B70">PayPal</text>
-</svg>

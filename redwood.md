@@ -1,28 +1,28 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/release_banner_v7_warm_16x9.png" alt="Project Elixir v7.0 Android 17 Cinnamon Bun" />
+  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/banner_device_wiki.svg" alt="Project Elixir v7.0 Installation Guide" width="100%" />
 </p>
 
-<br>
-
-### Introducing Project Elixir v7.0 — Android 17 (Cinnamon Bun · `cb`) シ
+## Installation Guide — Redmi Note 12 Pro Speed / POCO X5 Pro 5G (`redwood`) シ
 
 > *"Redefine Simplicity with your Android experience on our minimalistic custom ROM — where Material 3 Expressive design meets robust security, performance, and stability."*
 
-### Installation Guide for Redmi Note 12 Pro Speed / POCO X5 Pro 5G (`redwood`)
+<p>
+  <a href="https://projectelixiros.com/download"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_download.svg" alt="Download Builds" height="38" /></a>&nbsp;
+  <a href="https://github.com/ProjectElixir-Devices/Changelogs/blob/cb/redwood.md"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_changelog.svg" alt="Changelog" height="38" /></a>&nbsp;
+  <a href="https://projectelixiros.com/documentation"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_docs.svg" alt="Maintainers Code" height="38" /></a>
+</p>
 
 > [!CAUTION]
-> - Your warranty may be void after unlocking the bootloader.
-> - Project Elixir is not responsible for any damage caused by improper flashing, third-party kernels, or mods. Always back up your data before flashing.
+> - Unlocking the bootloader may void your device warranty. Always back up your important data before flashing.
+> - Project Elixir is not responsible for damage caused by improper flashing, third-party kernels, or unauthorized mods.
 
 > [!WARNING]
-> **Branch Reference:** `A12 = v2.0 (snow)` · `A13 = v3.0 (Tiramisu)` · `A14 = v4.0 (UNO)` · `A15 = v5.0 (vany)` · `A16 = v6.0 (bkl)` · **`A17 = v7.0 (cb)`**
+> **Branch Map:** `A12 = v2.0 (snow)` · `A13 = v3.0 (Tiramisu)` · `A14 = v4.0 (UNO)` · `A15 = v5.0 (vany)` · `A16 = v6.0 (bkl)` · **`A17 = v7.0 (cb)`**
 
 > [!TIP]
-> **Basic Requirements:**
 > - These instructions apply to **Project Elixir v7.0 (Android 17 · Cinnamon Bun)**.
-> - Your device must have an **unlocked bootloader** and latest **Android Platform Tools** installed on your PC.
-> - Upgrading from Android 12/13/14/15/16 or any other ROM requires a **Clean Flash (Format Data)**.
-> - **GApps are pre-included** in the ROM zip.
+> - **GApps are pre-included** in the ROM zip — do not flash separate GApps.
+> - Upgrading from an older Android release requires a **Clean Flash (Format Data)**.
 
 ### Step 1: Download Required Files
 1. **Android Platform Tools:** [Download latest Platform Tools](https://developer.android.com/tools/releases/platform-tools)
@@ -46,17 +46,35 @@
 
 ---
 
-### Essential Project Elixir Links
+### Project Links
 
-- **Official Website:** [projectelixiros.com](https://projectelixiros.com)
-- **Official Downloads:** [projectelixiros.com/download](https://projectelixiros.com/download)
-- **Full Changelogs:** [projectelixiros.com/changelog](https://projectelixiros.com/changelog)
-- **Maintainers Code & Documentation:** [projectelixiros.com/documentation](https://projectelixiros.com/documentation)
-- **Apply for Maintainership:** [Maintainer Application Form](https://docs.google.com/forms/d/1eme8i0nXFNpv2fEfbskoANIwLUGy4KcYXssluWv6obE)
-- **Telegram Updates Channel:** [@Elixir_Updates](https://t.me/Elixir_Updates)
-- **Telegram Community Group:** [@Elixir_Discussion](https://t.me/Elixir_Discussion)
-- **Support / Buy Me a Coffee:** [projectelixiros.com/donate](https://projectelixiros.com/donate)
+<p>
+  <a href="https://projectelixiros.com"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_website.svg" alt="Official Website" height="38" /></a>&nbsp;
+  <a href="https://projectelixiros.com/team"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_team.svg" alt="Meet the Team" height="38" /></a>&nbsp;
+  <a href="https://projectelixiros.com/download"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_download.svg" alt="Download Builds" height="38" /></a><br/>
+  <a href="https://projectelixiros.com/changelog"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_changelog.svg" alt="Changelog" height="38" /></a>&nbsp;
+  <a href="https://t.me/Elixir_Updates"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_updates.svg" alt="Telegram Updates" height="38" /></a>&nbsp;
+  <a href="https://t.me/Elixir_Discussion"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_support.svg" alt="Support Group" height="38" /></a>
+</p>
+
+### Support Project Elixir
+
+Project Elixir is independently maintained and community-driven. Support ongoing development and server infrastructure:
+
+<p>
+  <a href="https://www.patreon.com/ProjectElixir"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_patreon.svg" alt="Patreon Early Access" height="38" /></a>&nbsp;
+  <a href="https://projectelixiros.com/donate"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_bmc.svg" alt="Buy Me a Coffee" height="38" /></a>&nbsp;
+  <a href="https://projectelixiros.com/donate"><img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/btn_paypal.svg" alt="PayPal" height="38" /></a>
+</p>
+
+UPI ID *(click the copy button on the right to copy directly to clipboard)*
+
+```text
+dwarmachine24@oksbi
+```
+
+---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/banners/buymeacoffee_cover_4x1_bmc_light.png" alt="Project Elixir Android 17" />
+  <img src="https://raw.githubusercontent.com/Project-Elixir/docs/json/assets/svg/footer_copyright.svg" alt="Project Elixir Copyright Banner" width="100%" />
 </p>
