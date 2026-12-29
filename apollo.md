@@ -28,7 +28,7 @@
 1. Download the latest Android platform tools for Windows from the link below:
    - **Platform Tools Link (Windows)**: [platform-tools-latest-windows.zip](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
 
-2. Download the Project Elixir ROM for from a reliable source.
+2. Download the Project Elixir ROM from a reliable source.
    - **Project Elixir ROM Link**: [DOWNLOAD](https://projectelixiros.com/device/apollo)
 
 3. Download the Recovery from the link below:

@@ -81,8 +81,8 @@ fastboot reboot recovery
 
 **Retrofit Dynamic Partitions** `(v5.0 and above versions)` - Clean Flash
 ```
-- Download the latest build (Need to clean flash if you are on Android 14)
-- Take a backup for safe side (If you are coming from Android 14 you need to do a clean flash)
+- Download the latest Android 17 build (Clean flash is mandatory when upgrading from Android 12–16)
+- Back up your important data before flashing (Clean flash + Format Data is mandatory)
 - Flash provided recovery Retrofit Supported Recovery from link [Same like step 3]
 - Boot to Retrofit Supported Recovery 
 - Wipe Data by going to "Factory reset" section in recovery (only click Format data/factory reset)
@@ -123,7 +123,7 @@ Decrypted to Decrypted `(Android 17 (Cinnamon Bun) to Android 17 (Cinnamon Bun))
 > **Notes specific to device build**
 > * Firmware and Gapps are already included in zip no need to flash additionally
 > * If you are coming from ports or HentaiOS you need to Format Data and flash latest firmware
-> * If you are coming from Android 12 or 13 to Android 17 (Cinnamon Bun) then clean flash is compulsory and format data.
+> * If you are coming from Android 12/13/14/15/16 to Android 17 (Cinnamon Bun), a clean flash and Format Data are mandatory.
 > * If you are encrypted do format Data before flashing build to avoid bugs.
 
 <br>

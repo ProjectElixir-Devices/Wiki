@@ -31,7 +31,7 @@
 2. Download Your Regional Frimware:
    - **Frimware Download Link**: [DOWNLOAD](https://www.xmfirmwareupdater.com/firmware/garnet/)
 
-2. Download the Project Elixir ROM for from a reliable source.
+2. Download the Project Elixir ROM from a reliable source.
    - **Project Elixir ROM Link**: [DOWNLOAD](https://projectelixiros.com/device/garnet)
 
 3. Download the Recovery from the link below:

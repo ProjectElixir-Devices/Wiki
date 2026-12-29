@@ -40,7 +40,7 @@
 2. Download the Recovery from the link below:
    - **Recovery Link [ For Android 16 ]:** [Recovery](https://www.pling.com/p/1830777/)
 
-3. Download the Project Elixir ROM for from a reliable source.
+3. Download the Project Elixir ROM from a reliable source.
    - **Project Elixir ROM Link**: [DOWNLOAD](https://projectelixiros.com/device/PocoF2Pro)
 
 4. Download the required Firmware package:

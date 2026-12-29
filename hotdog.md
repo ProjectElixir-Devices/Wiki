@@ -28,14 +28,14 @@
 1. Download the latest Android platform tools for Windows from the link below:
    - **Platform Tools Link (Windows)**: [platform-tools-latest-windows.zip](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
 
-2. Download the Project Elixir ROM for from a reliable source.
+2. Download the Project Elixir ROM from a reliable source.
    - **Project Elixir ROM Link**: [DOWNLOAD](https://projectelixiros.com/device/hotdog)
 
 3. Download the Recovery/Boot/other required files:
-   - **Reqired files Link [ For Android 17 (Cinnamon Bun) ]:** [Tap Here](https://projectelixiros.com/device/hotdog)
+   - **Required files Link [ For Android 17 (Cinnamon Bun) ]:** [Tap Here](https://projectelixiros.com/device/hotdog)
 
 > [!Warning]
-> * I am assuing that you have already unlocked the bootloader and ready to go. If not then please unlock your bootloader first using fastboot mode.
+> * I am assuming that you have already unlocked the bootloader and ready to go. If not then please unlock your bootloader first using fastboot mode.
 > * If you are unsure what firmware version you are currently on, we strongly recommend returning to the corresponding stock OS before following the installation guide!
 > * Unlocking the bootloader will erase all data on your device! Before proceeding, ensure the data you would like to retain is backed up to your PC and/or your Google account, or equivalent.
 > * Please note that OEM backup solutions like Samsung and Motorola backup may not be accessible from Project Elixir once installed.

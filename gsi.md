@@ -51,7 +51,7 @@
 3. Tap **Reboot system now**. First boot completes within 5–10 minutes.
 
 ### Step 4: Post-Install Notes
-- **Play Integrity:** Open **Settings -> System -> Updater** and tap **Update Play Integrity**, clear Google Play Store data, and reboot once.
+- **System Health & Updates:** Use **Elixir Updater** for signed OTA updates and system compatibility refreshes.
 - **Automated Depth Clock:** Disabled cleanly by default; enable anytime under **Settings -> Essence -> Themes -> Automated Depth Clock**.
 
 ### Project Links

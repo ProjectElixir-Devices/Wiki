@@ -31,7 +31,7 @@
 2. Download the Recovery from the link below:
    - **Recovery Link [ For Android 17 (Cinnamon Bun) ]:** [Recovery](https://projectelixiros.com/device/surya)
 
-3. Download the Project Elixir ROM for from a reliable source.
+3. Download the Project Elixir ROM from a reliable source.
    - **Project Elixir ROM Link**: [DOWNLOAD](https://projectelixiros.com/device/surya)
 
 ### Step 2: Install ADB and Boot into Fastboot Mode
